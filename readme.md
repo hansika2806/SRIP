@@ -176,5 +176,5 @@ tensorflow / torch
 
 ## 👤 Author
 
-**[Your Name]**  
-[Your Email] | [GitHub Profile]
+Naga Hansika
+
